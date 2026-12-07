@@ -45,7 +45,7 @@
 **Alert Title:**  SOC141 - Phishing URL Detected
 **Severity:** High 
 **Destination Address** 91.189.114.8
-**Target:** user@copmpany.io
+**Target:** user@company.io
 
 **Hypothesis:** External Attacker is using malicious URL
 
