@@ -55,3 +55,25 @@
 **Classification:** True Positive - Malicious  
 **Action Taken:** Host contained
 **Time to Triage:** 20 minutes
+
+---
+
+## Alert #4
+**Date:** February 2 2021 04:24:09
+**Alert Title:** SOC120 - Phishing Mail Detected - Internal to Internal
+**Severity:** Medium  
+**Source IP:** XXX.XX.XX.X (Internal)
+**Source Address:** user@company.io (Internal)
+**Target Address:** user@company.io (Internal)
+
+**Hypothesis:** False positive; no suspicious activity
+
+**Evidence:**
+- No suspicious activity in email
+- Both internal addresses
+
+**Classification:** False Positive
+**Action Taken:** Closed alert
+**Time to Triage:** 6 minutes
+
+---
