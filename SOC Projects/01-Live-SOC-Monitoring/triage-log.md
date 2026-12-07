@@ -36,6 +36,22 @@
 
 **Classification:** True Positive - Malicious  
 **Action Taken:** Deleted email
-**Time to Triage:** 15 minutes
+**Time to Triage:** 20 minutes
 
 ---
+
+## Alert #3
+**Date:**  March 22 2021 21:23:12
+**Alert Title:**  SOC141 - Phishing URL Detected
+**Severity:** High 
+**Destination Address** 91.189.114.8
+**Target:** user@copmpany.io
+
+**Hypothesis:** External Attacker is using malicious URL
+
+**Evidence:**
+- Malicious URL (Malicious score: 100%)
+
+**Classification:** True Positive - Malicious  
+**Action Taken:** Host contained
+**Time to Triage:** 20 minutes
