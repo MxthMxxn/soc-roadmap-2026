@@ -104,7 +104,7 @@
 **Date:** 2-28-2022 04:12:45
 **Alert Title:** SOC168 - Whoami Command Detected in Request Body
 **Severity:** High  
-**Source IP:** 61.177.172.87 (External)
+**Source IP:** XX.XXX.XXX.XX (External)
 **Device Action:** Allowed
 
 
@@ -112,7 +112,7 @@
 
 **Evidence:**
 - Alert trigger by Request Body Containing the whoami string
-- Requested URL 'https://172.16.17.16/video/'
+- Requested URL 'https://XXX.XX.XX.XX/video/'
 - POST parameters include "cat /etc/passwd" and "cat /etc/shadow"
 
 **Classification:** True Positive
