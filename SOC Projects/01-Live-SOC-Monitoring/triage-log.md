@@ -184,3 +184,25 @@
 **Time to Triage:** 5 minutes
 
 ---
+
+## Alert #10
+**Date:** 2-26-2022 18:56:46
+**Alert Title:** SOC166 - Javascript Code Detected in Requested URL
+**Severity:** Medium  
+**Source IP:** XXX.XX.XX.XX (External)
+**Device Action:** Allowed
+
+
+**Hypothesis:** XSS test using Javascript in URL
+
+**Evidence:**
+- Alert triggered by Javascript code detected in URL
+- Multiple URL requests containing Javascript code
+- Only used "script" and "alert"
+- Stopped after multiple 302 HTTP statuses
+
+**Classification:** True Positive
+**Action Taken:** No action taken
+**Time to Triage:** 12 minutes
+
+---
