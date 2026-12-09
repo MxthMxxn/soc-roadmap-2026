@@ -112,7 +112,7 @@
 
 **Evidence:**
 - Alert trigger by Request Body Containing the whoami string
-- Requested URL 'https://XXX.XX.XX.XX/video/'
+- Requested URL "`https://XXX.XX.XX.XX/video/`"
 - POST parameters include "cat /etc/passwd" and "cat /etc/shadow"
 
 **Classification:** True Positive
@@ -132,7 +132,7 @@
 **Hypothesis:** Failed Local File Inclusion through GET parameters on our website
 
 **Evidence:**
-- Requested URL "https://XXX.XX.XX.XX/?file=../../../../etc/passwd"
+- Requested URL "`https://XXX.XX.XX.XX/?file=../../../../etc/passwd`"
 - HTTP Response Status: 500
 - No evidence of malicious code in server terminal history
 
