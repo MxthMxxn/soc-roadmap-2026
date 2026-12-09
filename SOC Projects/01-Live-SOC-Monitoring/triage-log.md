@@ -206,3 +206,21 @@
 **Time to Triage:** 12 minutes
 
 ---
+
+## Alert #11
+**Date:** 2-27-2022 00:36:04
+**Alert Title:** SOC167 - LS Command Detected in Requested URL
+**Severity:** High  
+**Source IP:** XXX.XX.XX.XX (Internal)
+**Device Action:** Allowed
+
+
+**Hypothesis:** False Postive triggered by internal device using URL with LS ("skills") 
+
+**Evidence:**
+- Alert triggered URL containing LS
+- No suspicious traffic
+
+**Classification:** False Positive
+**Action Taken:** No action taken
+**Time to Triage:** 6 minutes
