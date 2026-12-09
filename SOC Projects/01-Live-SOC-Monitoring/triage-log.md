@@ -4,7 +4,7 @@
 **Date:**  5-13-2024 09:22:00 
 **Alert Title:**  SOC282 - Phishing Alert - Deceptive Mail Detected
 **Severity:** Medium  
-**Source IP:** 37.120.233.226 (External)  
+**Source IP:** XX.XXX.XXX.XXX (External)  
 **Target:** user@company.io  
 
 **Hypothesis:** External attacker attempting command and control  
@@ -24,7 +24,7 @@
 **Date:**  3-21-2021 12:26:57
 **Alert Title:**  SOC140 - Phishing Mail Detected - Suspicious Task Scheduler
 **Severity:** Medium  
-**Source IP:**  189.162.189.159 (External)  
+**Source IP:**  XXX.XXX.XXX.XXX (External)  
 **Target:** user@company.io  
 
 **Hypothesis:** External attacker attempting to gain access through malicious attachment 
@@ -44,7 +44,7 @@
 **Date:**  3-22-2021 21:23:12
 **Alert Title:**  SOC141 - Phishing URL Detected
 **Severity:** High 
-**Destination Address** 91.189.114.8
+**Destination Address** XX.XXX.XXX.X
 **Target:** user@company.io
 
 **Hypothesis:** External Attacker is using malicious URL
