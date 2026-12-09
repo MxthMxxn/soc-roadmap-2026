@@ -77,3 +77,24 @@
 **Time to Triage:** 6 minutes
 
 ---
+## Alert #5
+**Date:** January 31 2021 15:48:30
+**Alert Title:** SOC114 - Malicious Attachment Detected - Phishing Alert
+**Severity:** High  
+**Source IP:** XXX.XX.XX.X (Internal)
+**Device Action:** Allowed
+**Source Address:** user@email.ca (External)
+**Target Address:** user@company.io (Internal)
+
+**Hypothesis:** Phishing email disguised as invoice
+
+**Evidence:**
+- Invoice sent to business email
+- File hash marked as malicious
+- Email not opened
+
+**Classification:** True Positive
+**Action Taken:** 
+**Time to Triage:** 23 minutes
+
+---
