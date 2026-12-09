@@ -151,7 +151,7 @@
 **Device Action:** Allowed
 
 
-**Hypothesis:** Failed Local File Inclusion through GET parameters on our website
+**Hypothesis:** Successful IDOR attack on website
 
 **Evidence:**
 - Alert triggered by consecutive requests to the same page
@@ -162,5 +162,25 @@
 **Classification:** True Positive
 **Action Taken:** Contained compromised device, escalated to tier 2
 **Time to Triage:** 9 minutes
+
+---
+
+## Alert #9
+**Date:** 2-25-2022 11:34:32
+**Alert Title:** SOC165 - Possible SQL Injection Payload Detected
+**Severity:** High  
+**Source IP:** XXX.XX.XXX.XX (External)
+**Device Action:** Allowed
+
+
+**Hypothesis:** Failed SQL Injection through website
+
+**Evidence:**
+- Requested URL Contains OR 1 = 1
+- HTTP response status: 500
+
+**Classification:** True Positive
+**Action Taken:** No action taken
+**Time to Triage:** 5 minutes
 
 ---
