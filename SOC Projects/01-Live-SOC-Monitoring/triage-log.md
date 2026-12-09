@@ -120,3 +120,25 @@
 **Time to Triage:** 30 minutes
 
 ---
+
+## Alert #7
+**Date:** 1-03-2022 10:10:41
+**Alert Title:** SOC170 - Passwd Found in Requested URL - Possible LFI Attack
+**Severity:** High  
+**Source IP:** XXX.XX.XX.XXX (External)
+**Device Action:** Allowed
+
+
+**Hypothesis:** Failed Local File Inclusion through GET parameters on our website
+
+**Evidence:**
+- Requested URL "https://XXX.XX.XX.XX/?file=../../../../etc/passwd"
+- HTTP Response Status: 500
+- No evidence of malicious code in server terminal history
+
+
+**Classification:** True Positive
+**Action Taken:** No action taken
+**Time to Triage:** 10 minutes
+
+---
