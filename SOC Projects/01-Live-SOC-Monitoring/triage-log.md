@@ -1,7 +1,7 @@
 # SOC Alert Triage Log
 
 ## Alert #1
-**Date:**  May 13 2024 09:22:00 
+**Date:**  5-13-2024 09:22:00 
 **Alert Title:**  SOC282 - Phishing Alert - Deceptive Mail Detected
 **Severity:** Medium  
 **Source IP:** 37.120.233.226 (External)  
@@ -21,7 +21,7 @@
 ---
 
 ## Alert #2
-**Date:**  March 21 2021 12:26:57
+**Date:**  3-21-2021 12:26:57
 **Alert Title:**  SOC140 - Phishing Mail Detected - Suspicious Task Scheduler
 **Severity:** Medium  
 **Source IP:**  189.162.189.159 (External)  
@@ -41,7 +41,7 @@
 ---
 
 ## Alert #3
-**Date:**  March 22 2021 21:23:12
+**Date:**  3-22-2021 21:23:12
 **Alert Title:**  SOC141 - Phishing URL Detected
 **Severity:** High 
 **Destination Address** 91.189.114.8
@@ -59,7 +59,7 @@
 ---
 
 ## Alert #4
-**Date:** February 2 2021 04:24:09
+**Date:** 2-2-2021 04:24:09
 **Alert Title:** SOC120 - Phishing Mail Detected - Internal to Internal
 **Severity:** Medium  
 **Source IP:** XXX.XX.XX.X (Internal)
@@ -77,8 +77,9 @@
 **Time to Triage:** 6 minutes
 
 ---
+
 ## Alert #5
-**Date:** January 31 2021 15:48:30
+**Date:** 1-31-2021 15:48:30
 **Alert Title:** SOC114 - Malicious Attachment Detected - Phishing Alert
 **Severity:** High  
 **Source IP:** XXX.XX.XX.X (Internal)
@@ -96,5 +97,26 @@
 **Classification:** True Positive
 **Action Taken:** 
 **Time to Triage:** 23 minutes
+
+---
+
+## Alert #6
+**Date:** 2-28-2022 04:12:45
+**Alert Title:** SOC168 - Whoami Command Detected in Request Body
+**Severity:** High  
+**Source IP:** 61.177.172.87 (External)
+**Device Action:** Allowed
+
+
+**Hypothesis:** Command Injection through POST parameters on our website
+
+**Evidence:**
+- Alert trigger by Request Body Containing the whoami string
+- Requested URL 'https://172.16.17.16/video/'
+- POST parameters include "cat /etc/passwd" and "cat /etc/shadow"
+
+**Classification:** True Positive
+**Action Taken:** Contained host device, performed tier 2 escalation
+**Time to Triage:** 30 minutes
 
 ---
