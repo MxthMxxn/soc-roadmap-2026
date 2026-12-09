@@ -142,3 +142,25 @@
 **Time to Triage:** 10 minutes
 
 ---
+
+## Alert #8
+**Date:** 2-28-2022 22:48:05
+**Alert Title:** SOC169 - Possible IDOR Attack Detected
+**Severity:** Medium  
+**Source IP:** XXX.XXX.XXX.XXX (External)
+**Device Action:** Allowed
+
+
+**Hypothesis:** Failed Local File Inclusion through GET parameters on our website
+
+**Evidence:**
+- Alert triggered by consecutive requests to the same page
+- URL contains "/get_user_info/"
+- Multiple POST IDOR attempts "user_id=2 through 5"
+- All attempts successful (HTTP Status: 200; Different HTTP response sizes for each attempt)
+
+**Classification:** True Positive
+**Action Taken:** Contained compromised device, escalated to tier 2
+**Time to Triage:** 9 minutes
+
+---
